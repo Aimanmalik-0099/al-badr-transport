@@ -1,0 +1,1 @@
+window.BUSINESS = {nameEn:"البدر السريع", nameAr:"البدر السريع", whatsapp:"966596829944"};

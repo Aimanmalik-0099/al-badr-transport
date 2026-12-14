@@ -1,0 +1,59 @@
+AL BADR — WEBSITE + BACKEND + ADMIN
+
+Yeh poori website ka naya backend version hai. Pehli website ka backup apne paas rakhein.
+
+KYA SHAMIL HAI?
+- Wahi green/cream/gold website, 12 pages, 18 photos aur existing video.
+- Arabic default + English choice.
+- Customer requests MySQL database mein save; customer ko reference number.
+- Admin login, booking search, status update, delete aur CSV download.
+- Admin se business name, call/WhatsApp numbers, Arabic/English text change.
+- Banner/service/route photos replace; gallery photos add, reorder aur remove.
+- Admin password change/reset.
+
+ZAROORI BAAT
+Yeh Node.js server wala version hai. index.html double-click karne ya ZIP ko
+Netlify Drop par upload karne se backend NAHI chalega. Website aur admin ko
+Node.js hosting + MySQL database + permanent upload storage chahiye.
+Abhi yeh live deploy nahi hua. Purani Netlify website apni jagah rahegi.
+
+APNE LAPTOP PAR CHALANA (Windows)
+1. ZIP par right-click > Extract All. Extracted folder open karein.
+2. Node.js 24 install hona chahiye; MySQL 8 ya MariaDB bhi start ho.
+3. MySQL mein al_badr database aur app user banayein (README.md mein SQL hai).
+4. .env.example ki copy banakar naam .env rakhein. DB_USER aur DB_PASSWORD bharein.
+   File extensions on rakhein: .env.txt nahi hona chahiye.
+5. Isi folder mein Terminal / PowerShell open karein:
+       npm ci
+       npm run setup
+   Setup admin username aur hidden password poochhega. Password khud choose karein,
+   kam az kam 12 characters. Koi default username/password nahi diya gaya.
+6. Chalayein:
+       npm start
+7. Browser mein kholein:
+       http://localhost:3000
+   Admin:
+       http://localhost:3000/admin/
+   Terminal band karne se local website band ho jayegi.
+
+ADMIN KAISE USE KAREIN
+Bookings: requests dekhein, status select karke Save status dabayein.
+Business: names/phone numbers badal kar Save dabayein.
+Text: page choose karke Arabic aur English dono text edit karein.
+Photos: photo select karein, upload complete hone dein, phir Save photos.
+Save buttons saari pending website edits save karte hain. Bookings alag save hoti hain.
+Gallery Remove sirf website se photo hatata hai; original file backup ke liye rehti hai.
+Password: password change karne ke baad dobara login karein.
+
+LIVE KARNE KE LIYE
+Hosting ke Node server par poora project rakhein (sirf public folder nahi).
+Database details aur APP_ORIGIN=https://aap-ka-domain env mein set karna hoga.
+NODE_ENV=production, HTTPS aur permanent UPLOAD_DIR zaroor set karein.
+README.md mein complete deployment instructions hain.
+
+TESTING KI HAD
+Automated API tests test database double par hain; asli MySQL server ke saath
+integration test aur hosting abhi baqi hai. Live karne ke baad ek test booking,
+admin login, photo upload aur server restart ke baad data check karein.
+WhatsApp/SMS/email automatic notification aur online payment is version mein nahi.
+WhatsApp button customer ki WhatsApp app kholta hai. Confirmation website par milti hai.

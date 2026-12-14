@@ -1,0 +1,2716 @@
+{
+  "nameAr": "البدر السريع",
+  "nameEn": "البدر السريع",
+  "call": "966539330427",
+  "whatsapp": "966596829944",
+  "hero": "assets/10.jpg",
+  "texts": {
+    "riyadh-to-makkah:text:0": {
+      "ar": "خدمة نقل السيارات المغلقة",
+      "en": "Enclosed car transport",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:1": {
+      "ar": "جدة • الرياض • الدمام",
+      "en": "Jeddah • Riyadh • Dammam",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:2": {
+      "ar": "القائمة",
+      "en": "Menu",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:3": {
+      "ar": "الرئيسية",
+      "en": "Home",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:4": {
+      "ar": "خدماتنا",
+      "en": "Services",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:5": {
+      "ar": "المسارات",
+      "en": "Routes",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:6": {
+      "ar": "من نحن",
+      "en": "About",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:7": {
+      "ar": "تواصل معنا",
+      "en": "Contact",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:8": {
+      "ar": "المعرض",
+      "en": "Gallery",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:9": {
+      "ar": "جميع المسارات ←",
+      "en": "← All routes",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:10": {
+      "ar": "نقل السيارات من الرياض إلى مكة المكرمة",
+      "en": "Car transport from Riyadh to Makkah",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:11": {
+      "ar": "رتب استلام سيارتك في الرياض وتسليمها في مكة المكرمة. أرسل تفاصيل المركبة للاستفسار عن التوفر والحصول على عرض سعر.",
+      "en": "Plan pickup in Riyadh and delivery in Makkah. Send your vehicle details to check availability and receive a quote.",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:12": {
+      "ar": "صورة من معرض أعمال نقل السيارات.",
+      "en": "A photo from our vehicle transport gallery.",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:13": {
+      "ar": "تفاصيل مسارك",
+      "en": "Your route at a glance",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:14": {
+      "ar": "مدينة الاستلام",
+      "en": "Pickup city",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:15": {
+      "ar": "الرياض",
+      "en": "Riyadh",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:16": {
+      "ar": "مدينة التسليم",
+      "en": "Delivery city",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:17": {
+      "ar": "مكة المكرمة",
+      "en": "Makkah",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:18": {
+      "ar": "ترتيبات النقل",
+      "en": "Transport arrangement",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:19": {
+      "ar": "تحدد حسب نوع سيارتك وحالتها",
+      "en": "Confirmed for your vehicle",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:20": {
+      "ar": "الاستلام والتسليم",
+      "en": "Pickup and delivery",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:21": {
+      "ar": "شارك عنوان الاستلام الدقيق في الرياض وعنوان التسليم في مكة المكرمة وبيانات الشخص المسؤول عن تسليم السيارة واستلامها. يتم الاتفاق على المواقع قبل تأكيد الحجز.",
+      "en": "Share the exact pickup address in Riyadh, the destination address in Makkah, and contact details for the person handing over and receiving the vehicle. Collection and delivery locations are agreed before booking.",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:22": {
+      "ar": "المعلومات المطلوبة لعرض السعر",
+      "en": "What to send for your quote",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:23": {
+      "ar": "ماركة السيارة وموديلها وسنة الصنع",
+      "en": "Vehicle make, model and year",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:24": {
+      "ar": "هل تعمل السيارة ويمكن تحريكها وتوجيهها؟",
+      "en": "Whether the car starts, rolls and steers",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:25": {
+      "ar": "موعد الاستلام المطلوب والمواقع الدقيقة",
+      "en": "Preferred pickup date and exact locations",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:26": {
+      "ar": "أي انخفاض في ارتفاع السيارة أو متطلبات تحميل خاصة",
+      "en": "Any low clearance or special loading requirements",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:27": {
+      "ar": "السعر والموعد",
+      "en": "Price and timing",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:28": {
+      "ar": "يعتمد السعر على مواقع الاستلام والتسليم وحجم السيارة وحالتها ومتطلبات التحميل وتوفر النقل. يتم الاتفاق مباشرة على السعر وموعد الاستلام وموعد التسليم المتوقع قبل التأكيد.",
+      "en": "The quote depends on the pickup and delivery locations, vehicle size and condition, loading needs and transport availability. Price, collection time and estimated delivery are agreed directly before confirmation.",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:29": {
+      "ar": "استفسر عن هذا المسار عبر واتساب",
+      "en": "Ask about this route on WhatsApp",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:30": {
+      "ar": "أدخل تفاصيل السيارة",
+      "en": "Fill in vehicle details",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:31": {
+      "ar": "قبل الاستلام",
+      "en": "Before collection",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:32": {
+      "ar": "أزل المتعلقات الشخصية والتقط صوراً واضحة للسيارة واتفق على الوثائق والمفاتيح المطلوبة للتسليم. أخبرنا مسبقاً بأي أضرار موجودة أو قيود على التحميل.",
+      "en": "Remove personal belongings, take clear photos of the vehicle, and agree on any documents and keys needed for handover. Tell us about any existing damage or loading restrictions in advance.",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:33": {
+      "ar": "مستعد لنقل سيارتك؟",
+      "en": "Ready for your next move?",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:34": {
+      "ar": "ابدأ بمسارك، ودعنا نناقش التفاصيل.",
+      "en": "Start with your route. We’ll discuss the details.",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:35": {
+      "ar": "اطلب عرض سعر",
+      "en": "Get a transport quote",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:36": {
+      "ar": "سطحة هيدروليك مغلقة لنقل السيارات",
+      "en": "Enclosed hydraulic vehicle transport",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:37": {
+      "ar": "روابط سريعة",
+      "en": "Quick links",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:38": {
+      "ar": "الرئيسية",
+      "en": "Home",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:39": {
+      "ar": "الخدمات",
+      "en": "Services",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:40": {
+      "ar": "المسارات",
+      "en": "Routes",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:41": {
+      "ar": "معرض الصور",
+      "en": "Gallery",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:42": {
+      "ar": "تواصل معنا",
+      "en": "Contact us",
+      "page": "riyadh-to-makkah"
+    },
+    "riyadh-to-makkah:text:43": {
+      "ar": "واتساب",
+      "en": "WhatsApp",
+      "page": "riyadh-to-makkah"
+    },
+    "gallery:text:0": {
+      "ar": "خدمة نقل السيارات المغلقة",
+      "en": "Enclosed car transport",
+      "page": "gallery"
+    },
+    "gallery:text:1": {
+      "ar": "جدة • الرياض • الدمام",
+      "en": "Jeddah • Riyadh • Dammam",
+      "page": "gallery"
+    },
+    "gallery:text:2": {
+      "ar": "القائمة",
+      "en": "Menu",
+      "page": "gallery"
+    },
+    "gallery:text:3": {
+      "ar": "الرئيسية",
+      "en": "Home",
+      "page": "gallery"
+    },
+    "gallery:text:4": {
+      "ar": "خدماتنا",
+      "en": "Services",
+      "page": "gallery"
+    },
+    "gallery:text:5": {
+      "ar": "المسارات",
+      "en": "Routes",
+      "page": "gallery"
+    },
+    "gallery:text:6": {
+      "ar": "من نحن",
+      "en": "About",
+      "page": "gallery"
+    },
+    "gallery:text:7": {
+      "ar": "تواصل معنا",
+      "en": "Contact",
+      "page": "gallery"
+    },
+    "gallery:text:8": {
+      "ar": "المعرض",
+      "en": "Gallery",
+      "page": "gallery"
+    },
+    "gallery:text:9": {
+      "ar": "نقل السيارات على أرض الواقع",
+      "en": "OUR TRANSPORT IN ACTION",
+      "page": "gallery"
+    },
+    "gallery:text:10": {
+      "ar": "معرض نقل السيارات",
+      "en": "Vehicle transport gallery",
+      "page": "gallery"
+    },
+    "gallery:text:11": {
+      "ar": "اضغط على الصورة لمشاهدتها كاملة.",
+      "en": "Select a photo to view it in full.",
+      "page": "gallery"
+    },
+    "gallery:text:12": {
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport",
+      "page": "gallery"
+    },
+    "gallery:text:13": {
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport",
+      "page": "gallery"
+    },
+    "gallery:text:14": {
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport",
+      "page": "gallery"
+    },
+    "gallery:text:15": {
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport",
+      "page": "gallery"
+    },
+    "gallery:text:16": {
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport",
+      "page": "gallery"
+    },
+    "gallery:text:17": {
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport",
+      "page": "gallery"
+    },
+    "gallery:text:18": {
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport",
+      "page": "gallery"
+    },
+    "gallery:text:19": {
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport",
+      "page": "gallery"
+    },
+    "gallery:text:20": {
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport",
+      "page": "gallery"
+    },
+    "gallery:text:21": {
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport",
+      "page": "gallery"
+    },
+    "gallery:text:22": {
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport",
+      "page": "gallery"
+    },
+    "gallery:text:23": {
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport",
+      "page": "gallery"
+    },
+    "gallery:text:24": {
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport",
+      "page": "gallery"
+    },
+    "gallery:text:25": {
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport",
+      "page": "gallery"
+    },
+    "gallery:text:26": {
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport",
+      "page": "gallery"
+    },
+    "gallery:text:27": {
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport",
+      "page": "gallery"
+    },
+    "gallery:text:28": {
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport",
+      "page": "gallery"
+    },
+    "gallery:text:29": {
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport",
+      "page": "gallery"
+    },
+    "gallery:text:30": {
+      "ar": "شاهد عملية النقل",
+      "en": "Watch the transport video",
+      "page": "gallery"
+    },
+    "gallery:text:31": {
+      "ar": "مستعد لنقل سيارتك؟",
+      "en": "Ready for your next move?",
+      "page": "gallery"
+    },
+    "gallery:text:32": {
+      "ar": "ابدأ بمسارك، ودعنا نناقش التفاصيل.",
+      "en": "Start with your route. We’ll discuss the details.",
+      "page": "gallery"
+    },
+    "gallery:text:33": {
+      "ar": "اطلب عرض سعر",
+      "en": "Get a transport quote",
+      "page": "gallery"
+    },
+    "gallery:text:34": {
+      "ar": "سطحة هيدروليك مغلقة لنقل السيارات",
+      "en": "Enclosed hydraulic vehicle transport",
+      "page": "gallery"
+    },
+    "gallery:text:35": {
+      "ar": "روابط سريعة",
+      "en": "Quick links",
+      "page": "gallery"
+    },
+    "gallery:text:36": {
+      "ar": "الرئيسية",
+      "en": "Home",
+      "page": "gallery"
+    },
+    "gallery:text:37": {
+      "ar": "الخدمات",
+      "en": "Services",
+      "page": "gallery"
+    },
+    "gallery:text:38": {
+      "ar": "المسارات",
+      "en": "Routes",
+      "page": "gallery"
+    },
+    "gallery:text:39": {
+      "ar": "معرض الصور",
+      "en": "Gallery",
+      "page": "gallery"
+    },
+    "gallery:text:40": {
+      "ar": "تواصل معنا",
+      "en": "Contact us",
+      "page": "gallery"
+    },
+    "gallery:text:41": {
+      "ar": "واتساب",
+      "en": "WhatsApp",
+      "page": "gallery"
+    },
+    "index:text:0": {
+      "ar": "خدمة نقل السيارات المغلقة",
+      "en": "Enclosed car transport",
+      "page": "index"
+    },
+    "index:text:1": {
+      "ar": "جدة • الرياض • الدمام",
+      "en": "Jeddah • Riyadh • Dammam",
+      "page": "index"
+    },
+    "index:text:2": {
+      "ar": "القائمة",
+      "en": "Menu",
+      "page": "index"
+    },
+    "index:text:3": {
+      "ar": "الرئيسية",
+      "en": "Home",
+      "page": "index"
+    },
+    "index:text:4": {
+      "ar": "خدماتنا",
+      "en": "Services",
+      "page": "index"
+    },
+    "index:text:5": {
+      "ar": "المسارات",
+      "en": "Routes",
+      "page": "index"
+    },
+    "index:text:6": {
+      "ar": "من نحن",
+      "en": "About",
+      "page": "index"
+    },
+    "index:text:7": {
+      "ar": "تواصل معنا",
+      "en": "Contact",
+      "page": "index"
+    },
+    "index:text:8": {
+      "ar": "المعرض",
+      "en": "Gallery",
+      "page": "index"
+    },
+    "index:text:9": {
+      "ar": "سطحة هيدروليك مغلقة جدة إلي الرياض",
+      "en": "Enclosed hydraulic car transport from Jeddah to Riyadh",
+      "page": "index"
+    },
+    "index:text:10": {
+      "ar": "سيارتك.<br>في أيدٍ أمينة.",
+      "en": "Your vehicle.<br>Handled with care.",
+      "page": "index"
+    },
+    "index:text:11": {
+      "ar": "اطلب عرض سعر",
+      "en": "Request a quote",
+      "page": "index"
+    },
+    "index:text:12": {
+      "ar": "◇ نقل بناقلة مغلقة",
+      "en": "◇ Enclosed vehicle carrier",
+      "page": "index"
+    },
+    "index:text:13": {
+      "ar": "♧ عناية بسيارتك",
+      "en": "♧ Care for your vehicle",
+      "page": "index"
+    },
+    "index:text:14": {
+      "ar": "⌖ نقل بين المدن",
+      "en": "⌖ City-to-city transport",
+      "page": "index"
+    },
+    "index:text:15": {
+      "ar": "خدمات نقل السيارات",
+      "en": "Car transport services",
+      "page": "index"
+    },
+    "index:text:16": {
+      "ar": "نقل بين المدن",
+      "en": "City-to-city transport",
+      "page": "index"
+    },
+    "index:text:17": {
+      "ar": "رتب استلام وتسليم سيارتك بين المدن. شارك مسارك لمعرفة التوفر والسعر.",
+      "en": "Arrange vehicle pickup and delivery between cities. Share your route for availability and a tailored quote.",
+      "page": "index"
+    },
+    "index:text:18": {
+      "ar": "اطلب التفاصيل ←",
+      "en": "Request details →",
+      "page": "index"
+    },
+    "index:text:19": {
+      "ar": "نقل بالسطحة",
+      "en": "Flatbed transport",
+      "page": "index"
+    },
+    "index:text:20": {
+      "ar": "انقل سيارتك بالسطحة. أخبرنا بنوعها وحالتها ووجهتها لترتيب النقل المناسب.",
+      "en": "Move your vehicle on a flatbed. Tell us its model, condition and destination so we can plan the right transport.",
+      "page": "index"
+    },
+    "index:text:21": {
+      "ar": "اطلب التفاصيل ←",
+      "en": "Request details →",
+      "page": "index"
+    },
+    "index:text:22": {
+      "ar": "نقل السيارات المتعطلة",
+      "en": "Vehicle recovery",
+      "page": "index"
+    },
+    "index:text:23": {
+      "ar": "هل تحتاج إلى نقل سيارة لا يمكن قيادتها؟ شارك موقعها وحالتها عند طلب المساعدة.",
+      "en": "Need to move a vehicle that cannot be driven? Share its location and condition when requesting assistance.",
+      "page": "index"
+    },
+    "index:text:24": {
+      "ar": "اطلب التفاصيل ←",
+      "en": "Request details →",
+      "page": "index"
+    },
+    "index:text:25": {
+      "ar": "معرض الصور",
+      "en": "Photo gallery",
+      "page": "index"
+    },
+    "index:text:26": {
+      "ar": "المزيد من الصور والفيديو ←",
+      "en": "More photos & video →",
+      "page": "index"
+    },
+    "index:text:27": {
+      "ar": "جدة إلى الرياض",
+      "en": "Jeddah to Riyadh",
+      "page": "index"
+    },
+    "index:text:28": {
+      "ar": "نقل السيارات بسطحة مغلقة",
+      "en": "Enclosed vehicle transport",
+      "page": "index"
+    },
+    "index:text:29": {
+      "ar": "اطلب عرض سعر ←",
+      "en": "Request a quote →",
+      "page": "index"
+    },
+    "index:text:30": {
+      "ar": "جدة إلى الدمام",
+      "en": "Jeddah to Dammam",
+      "page": "index"
+    },
+    "index:text:31": {
+      "ar": "نقل السيارات بسطحة مغلقة",
+      "en": "Enclosed vehicle transport",
+      "page": "index"
+    },
+    "index:text:32": {
+      "ar": "اطلب عرض سعر ←",
+      "en": "Request a quote →",
+      "page": "index"
+    },
+    "index:text:33": {
+      "ar": "مستعد لنقل سيارتك؟",
+      "en": "Ready for your next move?",
+      "page": "index"
+    },
+    "index:text:34": {
+      "ar": "ابدأ بمسارك، ودعنا نناقش التفاصيل.",
+      "en": "Start with your route. We’ll discuss the details.",
+      "page": "index"
+    },
+    "index:text:35": {
+      "ar": "اطلب عرض سعر",
+      "en": "Get a transport quote",
+      "page": "index"
+    },
+    "index:text:36": {
+      "ar": "سطحة هيدروليك مغلقة لنقل السيارات",
+      "en": "Enclosed hydraulic vehicle transport",
+      "page": "index"
+    },
+    "index:text:37": {
+      "ar": "روابط سريعة",
+      "en": "Quick links",
+      "page": "index"
+    },
+    "index:text:38": {
+      "ar": "الرئيسية",
+      "en": "Home",
+      "page": "index"
+    },
+    "index:text:39": {
+      "ar": "الخدمات",
+      "en": "Services",
+      "page": "index"
+    },
+    "index:text:40": {
+      "ar": "المسارات",
+      "en": "Routes",
+      "page": "index"
+    },
+    "index:text:41": {
+      "ar": "معرض الصور",
+      "en": "Gallery",
+      "page": "index"
+    },
+    "index:text:42": {
+      "ar": "تواصل معنا",
+      "en": "Contact us",
+      "page": "index"
+    },
+    "index:text:43": {
+      "ar": "واتساب",
+      "en": "WhatsApp",
+      "page": "index"
+    },
+    "jeddah-to-riyadh:text:0": {
+      "ar": "خدمة نقل السيارات المغلقة",
+      "en": "Enclosed car transport",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:1": {
+      "ar": "جدة • الرياض • الدمام",
+      "en": "Jeddah • Riyadh • Dammam",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:2": {
+      "ar": "القائمة",
+      "en": "Menu",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:3": {
+      "ar": "الرئيسية",
+      "en": "Home",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:4": {
+      "ar": "خدماتنا",
+      "en": "Services",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:5": {
+      "ar": "المسارات",
+      "en": "Routes",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:6": {
+      "ar": "من نحن",
+      "en": "About",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:7": {
+      "ar": "تواصل معنا",
+      "en": "Contact",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:8": {
+      "ar": "المعرض",
+      "en": "Gallery",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:9": {
+      "ar": "جميع المسارات ←",
+      "en": "← All routes",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:10": {
+      "ar": "سطحة هيدروليك مغلقة جدة إلي الرياض",
+      "en": "Enclosed hydraulic car transport from Jeddah to Riyadh",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:11": {
+      "ar": "رتب استلام سيارتك في جدة وتسليمها في الرياض. أرسل تفاصيل المركبة للاستفسار عن التوفر والحصول على عرض سعر.",
+      "en": "Plan pickup in Jeddah and delivery in Riyadh. Send your vehicle details to check availability and receive a quote.",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:12": {
+      "ar": "صورة من معرض أعمال نقل السيارات.",
+      "en": "A photo from our vehicle transport gallery.",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:13": {
+      "ar": "تفاصيل مسارك",
+      "en": "Your route at a glance",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:14": {
+      "ar": "مدينة الاستلام",
+      "en": "Pickup city",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:15": {
+      "ar": "جدة",
+      "en": "Jeddah",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:16": {
+      "ar": "مدينة التسليم",
+      "en": "Delivery city",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:17": {
+      "ar": "الرياض",
+      "en": "Riyadh",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:18": {
+      "ar": "ترتيبات النقل",
+      "en": "Transport arrangement",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:19": {
+      "ar": "تحدد حسب نوع سيارتك وحالتها",
+      "en": "Confirmed for your vehicle",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:20": {
+      "ar": "الاستلام والتسليم",
+      "en": "Pickup and delivery",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:21": {
+      "ar": "شارك عنوان الاستلام الدقيق في جدة وعنوان التسليم في الرياض وبيانات الشخص المسؤول عن تسليم السيارة واستلامها. يتم الاتفاق على المواقع قبل تأكيد الحجز.",
+      "en": "Share the exact pickup address in Jeddah, the destination address in Riyadh, and contact details for the person handing over and receiving the vehicle. Collection and delivery locations are agreed before booking.",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:22": {
+      "ar": "المعلومات المطلوبة لعرض السعر",
+      "en": "What to send for your quote",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:23": {
+      "ar": "ماركة السيارة وموديلها وسنة الصنع",
+      "en": "Vehicle make, model and year",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:24": {
+      "ar": "هل تعمل السيارة ويمكن تحريكها وتوجيهها؟",
+      "en": "Whether the car starts, rolls and steers",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:25": {
+      "ar": "موعد الاستلام المطلوب والمواقع الدقيقة",
+      "en": "Preferred pickup date and exact locations",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:26": {
+      "ar": "أي انخفاض في ارتفاع السيارة أو متطلبات تحميل خاصة",
+      "en": "Any low clearance or special loading requirements",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:27": {
+      "ar": "السعر والموعد",
+      "en": "Price and timing",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:28": {
+      "ar": "يعتمد السعر على مواقع الاستلام والتسليم وحجم السيارة وحالتها ومتطلبات التحميل وتوفر النقل. يتم الاتفاق مباشرة على السعر وموعد الاستلام وموعد التسليم المتوقع قبل التأكيد.",
+      "en": "The quote depends on the pickup and delivery locations, vehicle size and condition, loading needs and transport availability. Price, collection time and estimated delivery are agreed directly before confirmation.",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:29": {
+      "ar": "استفسر عن هذا المسار عبر واتساب",
+      "en": "Ask about this route on WhatsApp",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:30": {
+      "ar": "أدخل تفاصيل السيارة",
+      "en": "Fill in vehicle details",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:31": {
+      "ar": "قبل الاستلام",
+      "en": "Before collection",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:32": {
+      "ar": "أزل المتعلقات الشخصية والتقط صوراً واضحة للسيارة واتفق على الوثائق والمفاتيح المطلوبة للتسليم. أخبرنا مسبقاً بأي أضرار موجودة أو قيود على التحميل.",
+      "en": "Remove personal belongings, take clear photos of the vehicle, and agree on any documents and keys needed for handover. Tell us about any existing damage or loading restrictions in advance.",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:33": {
+      "ar": "مستعد لنقل سيارتك؟",
+      "en": "Ready for your next move?",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:34": {
+      "ar": "ابدأ بمسارك، ودعنا نناقش التفاصيل.",
+      "en": "Start with your route. We’ll discuss the details.",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:35": {
+      "ar": "اطلب عرض سعر",
+      "en": "Get a transport quote",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:36": {
+      "ar": "سطحة هيدروليك مغلقة لنقل السيارات",
+      "en": "Enclosed hydraulic vehicle transport",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:37": {
+      "ar": "روابط سريعة",
+      "en": "Quick links",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:38": {
+      "ar": "الرئيسية",
+      "en": "Home",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:39": {
+      "ar": "الخدمات",
+      "en": "Services",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:40": {
+      "ar": "المسارات",
+      "en": "Routes",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:41": {
+      "ar": "معرض الصور",
+      "en": "Gallery",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:42": {
+      "ar": "تواصل معنا",
+      "en": "Contact us",
+      "page": "jeddah-to-riyadh"
+    },
+    "jeddah-to-riyadh:text:43": {
+      "ar": "واتساب",
+      "en": "WhatsApp",
+      "page": "jeddah-to-riyadh"
+    },
+    "services:text:0": {
+      "ar": "خدمة نقل السيارات المغلقة",
+      "en": "Enclosed car transport",
+      "page": "services"
+    },
+    "services:text:1": {
+      "ar": "جدة • الرياض • الدمام",
+      "en": "Jeddah • Riyadh • Dammam",
+      "page": "services"
+    },
+    "services:text:2": {
+      "ar": "القائمة",
+      "en": "Menu",
+      "page": "services"
+    },
+    "services:text:3": {
+      "ar": "الرئيسية",
+      "en": "Home",
+      "page": "services"
+    },
+    "services:text:4": {
+      "ar": "خدماتنا",
+      "en": "Services",
+      "page": "services"
+    },
+    "services:text:5": {
+      "ar": "المسارات",
+      "en": "Routes",
+      "page": "services"
+    },
+    "services:text:6": {
+      "ar": "من نحن",
+      "en": "About",
+      "page": "services"
+    },
+    "services:text:7": {
+      "ar": "تواصل معنا",
+      "en": "Contact",
+      "page": "services"
+    },
+    "services:text:8": {
+      "ar": "المعرض",
+      "en": "Gallery",
+      "page": "services"
+    },
+    "services:text:9": {
+      "ar": "نقل السيارات",
+      "en": "VEHICLE TRANSPORT",
+      "page": "services"
+    },
+    "services:text:10": {
+      "ar": "نقل يناسب احتياجاتك.",
+      "en": "Transport, tailored to your needs.",
+      "page": "services"
+    },
+    "services:text:11": {
+      "ar": "اختر الخدمة المناسبة لسيارتك ورحلتك.",
+      "en": "Choose the service that suits your vehicle and journey.",
+      "page": "services"
+    },
+    "services:text:12": {
+      "ar": "نقل بين المدن",
+      "en": "City-to-city transport",
+      "page": "services"
+    },
+    "services:text:13": {
+      "ar": "رتب استلام وتسليم سيارتك بين المدن. شارك مسارك لمعرفة التوفر والسعر.",
+      "en": "Arrange vehicle pickup and delivery between cities. Share your route for availability and a tailored quote.",
+      "page": "services"
+    },
+    "services:text:14": {
+      "ar": "اطلب التفاصيل ←",
+      "en": "Request details →",
+      "page": "services"
+    },
+    "services:text:15": {
+      "ar": "نقل بالسطحة",
+      "en": "Flatbed transport",
+      "page": "services"
+    },
+    "services:text:16": {
+      "ar": "انقل سيارتك بالسطحة. أخبرنا بنوعها وحالتها ووجهتها لترتيب النقل المناسب.",
+      "en": "Move your vehicle on a flatbed. Tell us its model, condition and destination so we can plan the right transport.",
+      "page": "services"
+    },
+    "services:text:17": {
+      "ar": "اطلب التفاصيل ←",
+      "en": "Request details →",
+      "page": "services"
+    },
+    "services:text:18": {
+      "ar": "نقل السيارات المتعطلة",
+      "en": "Vehicle recovery",
+      "page": "services"
+    },
+    "services:text:19": {
+      "ar": "هل تحتاج إلى نقل سيارة لا يمكن قيادتها؟ شارك موقعها وحالتها عند طلب المساعدة.",
+      "en": "Need to move a vehicle that cannot be driven? Share its location and condition when requesting assistance.",
+      "page": "services"
+    },
+    "services:text:20": {
+      "ar": "اطلب التفاصيل ←",
+      "en": "Request details →",
+      "page": "services"
+    },
+    "services:text:21": {
+      "ar": "قبل الحجز، أكد ملاءمة المركبة وترتيبات التحميل والموعد وأي متطلبات خاصة.",
+      "en": "Before booking, confirm vehicle compatibility, loading arrangements, timing and any special requirements.",
+      "page": "services"
+    },
+    "services:text:22": {
+      "ar": "مستعد لنقل سيارتك؟",
+      "en": "Ready for your next move?",
+      "page": "services"
+    },
+    "services:text:23": {
+      "ar": "ابدأ بمسارك، ودعنا نناقش التفاصيل.",
+      "en": "Start with your route. We’ll discuss the details.",
+      "page": "services"
+    },
+    "services:text:24": {
+      "ar": "اطلب عرض سعر",
+      "en": "Get a transport quote",
+      "page": "services"
+    },
+    "services:text:25": {
+      "ar": "سطحة هيدروليك مغلقة لنقل السيارات",
+      "en": "Enclosed hydraulic vehicle transport",
+      "page": "services"
+    },
+    "services:text:26": {
+      "ar": "روابط سريعة",
+      "en": "Quick links",
+      "page": "services"
+    },
+    "services:text:27": {
+      "ar": "الرئيسية",
+      "en": "Home",
+      "page": "services"
+    },
+    "services:text:28": {
+      "ar": "الخدمات",
+      "en": "Services",
+      "page": "services"
+    },
+    "services:text:29": {
+      "ar": "المسارات",
+      "en": "Routes",
+      "page": "services"
+    },
+    "services:text:30": {
+      "ar": "معرض الصور",
+      "en": "Gallery",
+      "page": "services"
+    },
+    "services:text:31": {
+      "ar": "تواصل معنا",
+      "en": "Contact us",
+      "page": "services"
+    },
+    "services:text:32": {
+      "ar": "واتساب",
+      "en": "WhatsApp",
+      "page": "services"
+    },
+    "jeddah-to-madinah:text:0": {
+      "ar": "خدمة نقل السيارات المغلقة",
+      "en": "Enclosed car transport",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:1": {
+      "ar": "جدة • الرياض • الدمام",
+      "en": "Jeddah • Riyadh • Dammam",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:2": {
+      "ar": "القائمة",
+      "en": "Menu",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:3": {
+      "ar": "الرئيسية",
+      "en": "Home",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:4": {
+      "ar": "خدماتنا",
+      "en": "Services",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:5": {
+      "ar": "المسارات",
+      "en": "Routes",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:6": {
+      "ar": "من نحن",
+      "en": "About",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:7": {
+      "ar": "تواصل معنا",
+      "en": "Contact",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:8": {
+      "ar": "المعرض",
+      "en": "Gallery",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:9": {
+      "ar": "جميع المسارات ←",
+      "en": "← All routes",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:10": {
+      "ar": "نقل السيارات من جدة إلى المدينة المنورة",
+      "en": "Car transport from Jeddah to Madinah",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:11": {
+      "ar": "رتب استلام سيارتك في جدة وتسليمها في المدينة المنورة. أرسل تفاصيل المركبة للاستفسار عن التوفر والحصول على عرض سعر.",
+      "en": "Plan pickup in Jeddah and delivery in Madinah. Send your vehicle details to check availability and receive a quote.",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:12": {
+      "ar": "صورة من معرض أعمال نقل السيارات.",
+      "en": "A photo from our vehicle transport gallery.",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:13": {
+      "ar": "تفاصيل مسارك",
+      "en": "Your route at a glance",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:14": {
+      "ar": "مدينة الاستلام",
+      "en": "Pickup city",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:15": {
+      "ar": "جدة",
+      "en": "Jeddah",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:16": {
+      "ar": "مدينة التسليم",
+      "en": "Delivery city",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:17": {
+      "ar": "المدينة المنورة",
+      "en": "Madinah",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:18": {
+      "ar": "ترتيبات النقل",
+      "en": "Transport arrangement",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:19": {
+      "ar": "تحدد حسب نوع سيارتك وحالتها",
+      "en": "Confirmed for your vehicle",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:20": {
+      "ar": "الاستلام والتسليم",
+      "en": "Pickup and delivery",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:21": {
+      "ar": "شارك عنوان الاستلام الدقيق في جدة وعنوان التسليم في المدينة المنورة وبيانات الشخص المسؤول عن تسليم السيارة واستلامها. يتم الاتفاق على المواقع قبل تأكيد الحجز.",
+      "en": "Share the exact pickup address in Jeddah, the destination address in Madinah, and contact details for the person handing over and receiving the vehicle. Collection and delivery locations are agreed before booking.",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:22": {
+      "ar": "المعلومات المطلوبة لعرض السعر",
+      "en": "What to send for your quote",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:23": {
+      "ar": "ماركة السيارة وموديلها وسنة الصنع",
+      "en": "Vehicle make, model and year",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:24": {
+      "ar": "هل تعمل السيارة ويمكن تحريكها وتوجيهها؟",
+      "en": "Whether the car starts, rolls and steers",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:25": {
+      "ar": "موعد الاستلام المطلوب والمواقع الدقيقة",
+      "en": "Preferred pickup date and exact locations",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:26": {
+      "ar": "أي انخفاض في ارتفاع السيارة أو متطلبات تحميل خاصة",
+      "en": "Any low clearance or special loading requirements",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:27": {
+      "ar": "السعر والموعد",
+      "en": "Price and timing",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:28": {
+      "ar": "يعتمد السعر على مواقع الاستلام والتسليم وحجم السيارة وحالتها ومتطلبات التحميل وتوفر النقل. يتم الاتفاق مباشرة على السعر وموعد الاستلام وموعد التسليم المتوقع قبل التأكيد.",
+      "en": "The quote depends on the pickup and delivery locations, vehicle size and condition, loading needs and transport availability. Price, collection time and estimated delivery are agreed directly before confirmation.",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:29": {
+      "ar": "استفسر عن هذا المسار عبر واتساب",
+      "en": "Ask about this route on WhatsApp",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:30": {
+      "ar": "أدخل تفاصيل السيارة",
+      "en": "Fill in vehicle details",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:31": {
+      "ar": "قبل الاستلام",
+      "en": "Before collection",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:32": {
+      "ar": "أزل المتعلقات الشخصية والتقط صوراً واضحة للسيارة واتفق على الوثائق والمفاتيح المطلوبة للتسليم. أخبرنا مسبقاً بأي أضرار موجودة أو قيود على التحميل.",
+      "en": "Remove personal belongings, take clear photos of the vehicle, and agree on any documents and keys needed for handover. Tell us about any existing damage or loading restrictions in advance.",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:33": {
+      "ar": "مستعد لنقل سيارتك؟",
+      "en": "Ready for your next move?",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:34": {
+      "ar": "ابدأ بمسارك، ودعنا نناقش التفاصيل.",
+      "en": "Start with your route. We’ll discuss the details.",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:35": {
+      "ar": "اطلب عرض سعر",
+      "en": "Get a transport quote",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:36": {
+      "ar": "سطحة هيدروليك مغلقة لنقل السيارات",
+      "en": "Enclosed hydraulic vehicle transport",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:37": {
+      "ar": "روابط سريعة",
+      "en": "Quick links",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:38": {
+      "ar": "الرئيسية",
+      "en": "Home",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:39": {
+      "ar": "الخدمات",
+      "en": "Services",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:40": {
+      "ar": "المسارات",
+      "en": "Routes",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:41": {
+      "ar": "معرض الصور",
+      "en": "Gallery",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:42": {
+      "ar": "تواصل معنا",
+      "en": "Contact us",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-madinah:text:43": {
+      "ar": "واتساب",
+      "en": "WhatsApp",
+      "page": "jeddah-to-madinah"
+    },
+    "about:text:0": {
+      "ar": "خدمة نقل السيارات المغلقة",
+      "en": "Enclosed car transport",
+      "page": "about"
+    },
+    "about:text:1": {
+      "ar": "جدة • الرياض • الدمام",
+      "en": "Jeddah • Riyadh • Dammam",
+      "page": "about"
+    },
+    "about:text:2": {
+      "ar": "القائمة",
+      "en": "Menu",
+      "page": "about"
+    },
+    "about:text:3": {
+      "ar": "الرئيسية",
+      "en": "Home",
+      "page": "about"
+    },
+    "about:text:4": {
+      "ar": "خدماتنا",
+      "en": "Services",
+      "page": "about"
+    },
+    "about:text:5": {
+      "ar": "المسارات",
+      "en": "Routes",
+      "page": "about"
+    },
+    "about:text:6": {
+      "ar": "من نحن",
+      "en": "About",
+      "page": "about"
+    },
+    "about:text:7": {
+      "ar": "تواصل معنا",
+      "en": "Contact",
+      "page": "about"
+    },
+    "about:text:8": {
+      "ar": "المعرض",
+      "en": "Gallery",
+      "page": "about"
+    },
+    "about:text:9": {
+      "ar": "نقل السيارات",
+      "en": "VEHICLE TRANSPORT",
+      "page": "about"
+    },
+    "about:text:10": {
+      "ar": "طريقة أسهل لنقل سيارتك.",
+      "en": "A simpler way to move your car.",
+      "page": "about"
+    },
+    "about:text:11": {
+      "ar": "نقل السيارات بتواصل واضح ومباشر.",
+      "en": "Vehicle transport with clear, direct communication.",
+      "page": "about"
+    },
+    "about:text:12": {
+      "ar": "البدر السريع",
+      "en": "البدر السريع",
+      "page": "about"
+    },
+    "about:text:13": {
+      "ar": "عناية بسيارتك ووضوح في التعامل.",
+      "en": "Care for your car. Clarity for you.",
+      "page": "about"
+    },
+    "about:text:14": {
+      "ar": "نساعد العملاء على ترتيب نقل السيارات بخطوات بسيطة: شارك احتياجاتك، وناقش المسار والسعر، ثم أكد تفاصيل الاستلام والتسليم.",
+      "en": "We help customers arrange vehicle transport with a simple process: share your requirements, discuss the route and price, then confirm pickup and delivery details.",
+      "page": "about"
+    },
+    "about:text:15": {
+      "ar": "ما يهمنا",
+      "en": "What matters to us",
+      "page": "about"
+    },
+    "about:text:16": {
+      "ar": "فهم احتياجاتك والاتفاق على التفاصيل قبل الاستلام وتنظيم التسليم. تواصل معنا لمناقشة سيارتك والمسار المطلوب.",
+      "en": "Understanding your requirements, agreeing on the details before pickup, and keeping the handover organised. Contact us to discuss your vehicle and the route you need.",
+      "page": "about"
+    },
+    "about:text:17": {
+      "ar": "مستعد لنقل سيارتك؟",
+      "en": "Ready for your next move?",
+      "page": "about"
+    },
+    "about:text:18": {
+      "ar": "ابدأ بمسارك، ودعنا نناقش التفاصيل.",
+      "en": "Start with your route. We’ll discuss the details.",
+      "page": "about"
+    },
+    "about:text:19": {
+      "ar": "اطلب عرض سعر",
+      "en": "Get a transport quote",
+      "page": "about"
+    },
+    "about:text:20": {
+      "ar": "سطحة هيدروليك مغلقة لنقل السيارات",
+      "en": "Enclosed hydraulic vehicle transport",
+      "page": "about"
+    },
+    "about:text:21": {
+      "ar": "روابط سريعة",
+      "en": "Quick links",
+      "page": "about"
+    },
+    "about:text:22": {
+      "ar": "الرئيسية",
+      "en": "Home",
+      "page": "about"
+    },
+    "about:text:23": {
+      "ar": "الخدمات",
+      "en": "Services",
+      "page": "about"
+    },
+    "about:text:24": {
+      "ar": "المسارات",
+      "en": "Routes",
+      "page": "about"
+    },
+    "about:text:25": {
+      "ar": "معرض الصور",
+      "en": "Gallery",
+      "page": "about"
+    },
+    "about:text:26": {
+      "ar": "تواصل معنا",
+      "en": "Contact us",
+      "page": "about"
+    },
+    "about:text:27": {
+      "ar": "واتساب",
+      "en": "WhatsApp",
+      "page": "about"
+    },
+    "jeddah-to-dammam:text:0": {
+      "ar": "خدمة نقل السيارات المغلقة",
+      "en": "Enclosed car transport",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:1": {
+      "ar": "جدة • الرياض • الدمام",
+      "en": "Jeddah • Riyadh • Dammam",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:2": {
+      "ar": "القائمة",
+      "en": "Menu",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:3": {
+      "ar": "الرئيسية",
+      "en": "Home",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:4": {
+      "ar": "خدماتنا",
+      "en": "Services",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:5": {
+      "ar": "المسارات",
+      "en": "Routes",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:6": {
+      "ar": "من نحن",
+      "en": "About",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:7": {
+      "ar": "تواصل معنا",
+      "en": "Contact",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:8": {
+      "ar": "المعرض",
+      "en": "Gallery",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:9": {
+      "ar": "جميع المسارات ←",
+      "en": "← All routes",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:10": {
+      "ar": "سطحة هيدروليك مغلقة جدة إلي الدمام",
+      "en": "Enclosed hydraulic car transport from Jeddah to Dammam",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:11": {
+      "ar": "رتب استلام سيارتك في جدة وتسليمها في الدمام. أرسل تفاصيل المركبة للاستفسار عن التوفر والحصول على عرض سعر.",
+      "en": "Plan pickup in Jeddah and delivery in Dammam. Send your vehicle details to check availability and receive a quote.",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:12": {
+      "ar": "صورة من معرض أعمال نقل السيارات.",
+      "en": "A photo from our vehicle transport gallery.",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:13": {
+      "ar": "تفاصيل مسارك",
+      "en": "Your route at a glance",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:14": {
+      "ar": "مدينة الاستلام",
+      "en": "Pickup city",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:15": {
+      "ar": "جدة",
+      "en": "Jeddah",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:16": {
+      "ar": "مدينة التسليم",
+      "en": "Delivery city",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:17": {
+      "ar": "الدمام",
+      "en": "Dammam",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:18": {
+      "ar": "ترتيبات النقل",
+      "en": "Transport arrangement",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:19": {
+      "ar": "تحدد حسب نوع سيارتك وحالتها",
+      "en": "Confirmed for your vehicle",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:20": {
+      "ar": "الاستلام والتسليم",
+      "en": "Pickup and delivery",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:21": {
+      "ar": "شارك عنوان الاستلام الدقيق في جدة وعنوان التسليم في الدمام وبيانات الشخص المسؤول عن تسليم السيارة واستلامها. يتم الاتفاق على المواقع قبل تأكيد الحجز.",
+      "en": "Share the exact pickup address in Jeddah, the destination address in Dammam, and contact details for the person handing over and receiving the vehicle. Collection and delivery locations are agreed before booking.",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:22": {
+      "ar": "المعلومات المطلوبة لعرض السعر",
+      "en": "What to send for your quote",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:23": {
+      "ar": "ماركة السيارة وموديلها وسنة الصنع",
+      "en": "Vehicle make, model and year",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:24": {
+      "ar": "هل تعمل السيارة ويمكن تحريكها وتوجيهها؟",
+      "en": "Whether the car starts, rolls and steers",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:25": {
+      "ar": "موعد الاستلام المطلوب والمواقع الدقيقة",
+      "en": "Preferred pickup date and exact locations",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:26": {
+      "ar": "أي انخفاض في ارتفاع السيارة أو متطلبات تحميل خاصة",
+      "en": "Any low clearance or special loading requirements",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:27": {
+      "ar": "السعر والموعد",
+      "en": "Price and timing",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:28": {
+      "ar": "يعتمد السعر على مواقع الاستلام والتسليم وحجم السيارة وحالتها ومتطلبات التحميل وتوفر النقل. يتم الاتفاق مباشرة على السعر وموعد الاستلام وموعد التسليم المتوقع قبل التأكيد.",
+      "en": "The quote depends on the pickup and delivery locations, vehicle size and condition, loading needs and transport availability. Price, collection time and estimated delivery are agreed directly before confirmation.",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:29": {
+      "ar": "استفسر عن هذا المسار عبر واتساب",
+      "en": "Ask about this route on WhatsApp",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:30": {
+      "ar": "أدخل تفاصيل السيارة",
+      "en": "Fill in vehicle details",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:31": {
+      "ar": "قبل الاستلام",
+      "en": "Before collection",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:32": {
+      "ar": "أزل المتعلقات الشخصية والتقط صوراً واضحة للسيارة واتفق على الوثائق والمفاتيح المطلوبة للتسليم. أخبرنا مسبقاً بأي أضرار موجودة أو قيود على التحميل.",
+      "en": "Remove personal belongings, take clear photos of the vehicle, and agree on any documents and keys needed for handover. Tell us about any existing damage or loading restrictions in advance.",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:33": {
+      "ar": "مستعد لنقل سيارتك؟",
+      "en": "Ready for your next move?",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:34": {
+      "ar": "ابدأ بمسارك، ودعنا نناقش التفاصيل.",
+      "en": "Start with your route. We’ll discuss the details.",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:35": {
+      "ar": "اطلب عرض سعر",
+      "en": "Get a transport quote",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:36": {
+      "ar": "سطحة هيدروليك مغلقة لنقل السيارات",
+      "en": "Enclosed hydraulic vehicle transport",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:37": {
+      "ar": "روابط سريعة",
+      "en": "Quick links",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:38": {
+      "ar": "الرئيسية",
+      "en": "Home",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:39": {
+      "ar": "الخدمات",
+      "en": "Services",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:40": {
+      "ar": "المسارات",
+      "en": "Routes",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:41": {
+      "ar": "معرض الصور",
+      "en": "Gallery",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:42": {
+      "ar": "تواصل معنا",
+      "en": "Contact us",
+      "page": "jeddah-to-dammam"
+    },
+    "jeddah-to-dammam:text:43": {
+      "ar": "واتساب",
+      "en": "WhatsApp",
+      "page": "jeddah-to-dammam"
+    },
+    "routes:text:0": {
+      "ar": "خدمة نقل السيارات المغلقة",
+      "en": "Enclosed car transport",
+      "page": "routes"
+    },
+    "routes:text:1": {
+      "ar": "جدة • الرياض • الدمام",
+      "en": "Jeddah • Riyadh • Dammam",
+      "page": "routes"
+    },
+    "routes:text:2": {
+      "ar": "القائمة",
+      "en": "Menu",
+      "page": "routes"
+    },
+    "routes:text:3": {
+      "ar": "الرئيسية",
+      "en": "Home",
+      "page": "routes"
+    },
+    "routes:text:4": {
+      "ar": "خدماتنا",
+      "en": "Services",
+      "page": "routes"
+    },
+    "routes:text:5": {
+      "ar": "المسارات",
+      "en": "Routes",
+      "page": "routes"
+    },
+    "routes:text:6": {
+      "ar": "من نحن",
+      "en": "About",
+      "page": "routes"
+    },
+    "routes:text:7": {
+      "ar": "تواصل معنا",
+      "en": "Contact",
+      "page": "routes"
+    },
+    "routes:text:8": {
+      "ar": "المعرض",
+      "en": "Gallery",
+      "page": "routes"
+    },
+    "routes:text:9": {
+      "ar": "نقل السيارات",
+      "en": "VEHICLE TRANSPORT",
+      "page": "routes"
+    },
+    "routes:text:10": {
+      "ar": "نوصلك إلى وجهتك القادمة.",
+      "en": "Connecting your next destination.",
+      "page": "routes"
+    },
+    "routes:text:11": {
+      "ar": "مسارات مقترحة — تواصل معنا لتأكيد نطاق الخدمة الحالي.",
+      "en": "Suggested routes — contact us to confirm current coverage.",
+      "page": "routes"
+    },
+    "routes:text:12": {
+      "ar": "جدة ← الرياض",
+      "en": "Jeddah → Riyadh",
+      "page": "routes"
+    },
+    "routes:text:13": {
+      "ar": "عرض تفاصيل المسار والصور ←",
+      "en": "View route details and photos →",
+      "page": "routes"
+    },
+    "routes:text:14": {
+      "ar": "الرياض ← جدة",
+      "en": "Riyadh → Jeddah",
+      "page": "routes"
+    },
+    "routes:text:15": {
+      "ar": "عرض تفاصيل المسار والصور ←",
+      "en": "View route details and photos →",
+      "page": "routes"
+    },
+    "routes:text:16": {
+      "ar": "سطحة هيدروليك مغلقة جدة إلي الدمام",
+      "en": "Enclosed hydraulic transport: Jeddah to Dammam",
+      "page": "routes"
+    },
+    "routes:text:17": {
+      "ar": "عرض تفاصيل المسار والصور ←",
+      "en": "View route details and photos →",
+      "page": "routes"
+    },
+    "routes:text:18": {
+      "ar": "الرياض ← مكة",
+      "en": "Riyadh → Makkah",
+      "page": "routes"
+    },
+    "routes:text:19": {
+      "ar": "عرض تفاصيل المسار والصور ←",
+      "en": "View route details and photos →",
+      "page": "routes"
+    },
+    "routes:text:20": {
+      "ar": "الدمام ← الرياض",
+      "en": "Dammam → Riyadh",
+      "page": "routes"
+    },
+    "routes:text:21": {
+      "ar": "عرض تفاصيل المسار والصور ←",
+      "en": "View route details and photos →",
+      "page": "routes"
+    },
+    "routes:text:22": {
+      "ar": "جدة ← المدينة",
+      "en": "Jeddah → Madinah",
+      "page": "routes"
+    },
+    "routes:text:23": {
+      "ar": "عرض تفاصيل المسار والصور ←",
+      "en": "View route details and photos →",
+      "page": "routes"
+    },
+    "routes:text:24": {
+      "ar": "هل لديك مسار آخر؟ أرسل مدينتي الاستلام والتسليم للحصول على عرض سعر مناسب.",
+      "en": "Have a different route? Send your pickup and delivery cities for a personalised quote.",
+      "page": "routes"
+    },
+    "routes:text:25": {
+      "ar": "مستعد لنقل سيارتك؟",
+      "en": "Ready for your next move?",
+      "page": "routes"
+    },
+    "routes:text:26": {
+      "ar": "ابدأ بمسارك، ودعنا نناقش التفاصيل.",
+      "en": "Start with your route. We’ll discuss the details.",
+      "page": "routes"
+    },
+    "routes:text:27": {
+      "ar": "اطلب عرض سعر",
+      "en": "Get a transport quote",
+      "page": "routes"
+    },
+    "routes:text:28": {
+      "ar": "سطحة هيدروليك مغلقة لنقل السيارات",
+      "en": "Enclosed hydraulic vehicle transport",
+      "page": "routes"
+    },
+    "routes:text:29": {
+      "ar": "روابط سريعة",
+      "en": "Quick links",
+      "page": "routes"
+    },
+    "routes:text:30": {
+      "ar": "الرئيسية",
+      "en": "Home",
+      "page": "routes"
+    },
+    "routes:text:31": {
+      "ar": "الخدمات",
+      "en": "Services",
+      "page": "routes"
+    },
+    "routes:text:32": {
+      "ar": "المسارات",
+      "en": "Routes",
+      "page": "routes"
+    },
+    "routes:text:33": {
+      "ar": "معرض الصور",
+      "en": "Gallery",
+      "page": "routes"
+    },
+    "routes:text:34": {
+      "ar": "تواصل معنا",
+      "en": "Contact us",
+      "page": "routes"
+    },
+    "routes:text:35": {
+      "ar": "واتساب",
+      "en": "WhatsApp",
+      "page": "routes"
+    },
+    "contact:text:0": {
+      "ar": "خدمة نقل السيارات المغلقة",
+      "en": "Enclosed car transport",
+      "page": "contact"
+    },
+    "contact:text:1": {
+      "ar": "جدة • الرياض • الدمام",
+      "en": "Jeddah • Riyadh • Dammam",
+      "page": "contact"
+    },
+    "contact:text:2": {
+      "ar": "القائمة",
+      "en": "Menu",
+      "page": "contact"
+    },
+    "contact:text:3": {
+      "ar": "الرئيسية",
+      "en": "Home",
+      "page": "contact"
+    },
+    "contact:text:4": {
+      "ar": "خدماتنا",
+      "en": "Services",
+      "page": "contact"
+    },
+    "contact:text:5": {
+      "ar": "المسارات",
+      "en": "Routes",
+      "page": "contact"
+    },
+    "contact:text:6": {
+      "ar": "من نحن",
+      "en": "About",
+      "page": "contact"
+    },
+    "contact:text:7": {
+      "ar": "تواصل معنا",
+      "en": "Contact",
+      "page": "contact"
+    },
+    "contact:text:8": {
+      "ar": "المعرض",
+      "en": "Gallery",
+      "page": "contact"
+    },
+    "contact:text:9": {
+      "ar": "نقل السيارات",
+      "en": "VEHICLE TRANSPORT",
+      "page": "contact"
+    },
+    "contact:text:10": {
+      "ar": "لنخطط لنقل سيارتك.",
+      "en": "Let’s plan your next move.",
+      "page": "contact"
+    },
+    "contact:text:11": {
+      "ar": "شارك بعض التفاصيل لطلب عرض سعر.",
+      "en": "Share a few details to request a transport quote.",
+      "page": "contact"
+    },
+    "contact:text:12": {
+      "ar": "تواصل معنا مباشرة",
+      "en": "Talk to us directly",
+      "page": "contact"
+    },
+    "contact:text:13": {
+      "ar": "أخبرنا بموقع سيارتك ووجهتها لنناقش الخطوات التالية معك.",
+      "en": "Tell us where your car is and where it needs to go. We will discuss the next steps with you.",
+      "page": "contact"
+    },
+    "contact:text:14": {
+      "ar": "قائمة الحجز",
+      "en": "Booking checklist",
+      "page": "contact"
+    },
+    "contact:text:15": {
+      "ar": "موقع الاستلام • الوجهة • نوع السيارة • حالة السيارة • الموعد المفضل",
+      "en": "Pickup location • Destination • Vehicle model • Vehicle condition • Preferred date",
+      "page": "contact"
+    },
+    "contact:text:16": {
+      "ar": "اسمك",
+      "en": "Your name",
+      "page": "contact"
+    },
+    "contact:text:17": {
+      "ar": "رقم الهاتف",
+      "en": "Phone number",
+      "page": "contact"
+    },
+    "contact:text:18": {
+      "ar": "مدينة الاستلام",
+      "en": "Pickup city",
+      "page": "contact"
+    },
+    "contact:text:19": {
+      "ar": "مدينة التسليم",
+      "en": "Delivery city",
+      "page": "contact"
+    },
+    "contact:text:20": {
+      "ar": "نوع السيارة",
+      "en": "Vehicle model",
+      "page": "contact"
+    },
+    "contact:text:21": {
+      "ar": "تفاصيل إضافية",
+      "en": "Additional details",
+      "page": "contact"
+    },
+    "contact:text:23": {
+      "ar": "يفتح هذا واتساب مع طلبك. يتم تأكيد التوفر والسعر مباشرة مع الشركة.",
+      "en": "This opens WhatsApp with your request. Availability and pricing are confirmed directly with the business.",
+      "page": "contact"
+    },
+    "contact:text:24": {
+      "ar": "أرقام التواصل",
+      "en": "Contact numbers",
+      "page": "contact"
+    },
+    "contact:text:25": {
+      "ar": "واتساب",
+      "en": "WhatsApp",
+      "page": "contact"
+    },
+    "contact:text:26": {
+      "ar": "واتساب",
+      "en": "WhatsApp",
+      "page": "contact"
+    },
+    "contact:text:27": {
+      "ar": "مستعد لنقل سيارتك؟",
+      "en": "Ready for your next move?",
+      "page": "contact"
+    },
+    "contact:text:28": {
+      "ar": "ابدأ بمسارك، ودعنا نناقش التفاصيل.",
+      "en": "Start with your route. We’ll discuss the details.",
+      "page": "contact"
+    },
+    "contact:text:29": {
+      "ar": "اطلب عرض سعر",
+      "en": "Get a transport quote",
+      "page": "contact"
+    },
+    "contact:text:30": {
+      "ar": "سطحة هيدروليك مغلقة لنقل السيارات",
+      "en": "Enclosed hydraulic vehicle transport",
+      "page": "contact"
+    },
+    "contact:text:31": {
+      "ar": "روابط سريعة",
+      "en": "Quick links",
+      "page": "contact"
+    },
+    "contact:text:32": {
+      "ar": "الرئيسية",
+      "en": "Home",
+      "page": "contact"
+    },
+    "contact:text:33": {
+      "ar": "الخدمات",
+      "en": "Services",
+      "page": "contact"
+    },
+    "contact:text:34": {
+      "ar": "المسارات",
+      "en": "Routes",
+      "page": "contact"
+    },
+    "contact:text:35": {
+      "ar": "معرض الصور",
+      "en": "Gallery",
+      "page": "contact"
+    },
+    "contact:text:36": {
+      "ar": "تواصل معنا",
+      "en": "Contact us",
+      "page": "contact"
+    },
+    "contact:text:37": {
+      "ar": "واتساب",
+      "en": "WhatsApp",
+      "page": "contact"
+    },
+    "riyadh-to-jeddah:text:0": {
+      "ar": "خدمة نقل السيارات المغلقة",
+      "en": "Enclosed car transport",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:1": {
+      "ar": "جدة • الرياض • الدمام",
+      "en": "Jeddah • Riyadh • Dammam",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:2": {
+      "ar": "القائمة",
+      "en": "Menu",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:3": {
+      "ar": "الرئيسية",
+      "en": "Home",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:4": {
+      "ar": "خدماتنا",
+      "en": "Services",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:5": {
+      "ar": "المسارات",
+      "en": "Routes",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:6": {
+      "ar": "من نحن",
+      "en": "About",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:7": {
+      "ar": "تواصل معنا",
+      "en": "Contact",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:8": {
+      "ar": "المعرض",
+      "en": "Gallery",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:9": {
+      "ar": "جميع المسارات ←",
+      "en": "← All routes",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:10": {
+      "ar": "نقل السيارات من الرياض إلى جدة",
+      "en": "Car transport from Riyadh to Jeddah",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:11": {
+      "ar": "رتب استلام سيارتك في الرياض وتسليمها في جدة. أرسل تفاصيل المركبة للاستفسار عن التوفر والحصول على عرض سعر.",
+      "en": "Plan pickup in Riyadh and delivery in Jeddah. Send your vehicle details to check availability and receive a quote.",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:12": {
+      "ar": "صورة من معرض أعمال نقل السيارات.",
+      "en": "A photo from our vehicle transport gallery.",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:13": {
+      "ar": "تفاصيل مسارك",
+      "en": "Your route at a glance",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:14": {
+      "ar": "مدينة الاستلام",
+      "en": "Pickup city",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:15": {
+      "ar": "الرياض",
+      "en": "Riyadh",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:16": {
+      "ar": "مدينة التسليم",
+      "en": "Delivery city",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:17": {
+      "ar": "جدة",
+      "en": "Jeddah",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:18": {
+      "ar": "ترتيبات النقل",
+      "en": "Transport arrangement",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:19": {
+      "ar": "تحدد حسب نوع سيارتك وحالتها",
+      "en": "Confirmed for your vehicle",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:20": {
+      "ar": "الاستلام والتسليم",
+      "en": "Pickup and delivery",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:21": {
+      "ar": "شارك عنوان الاستلام الدقيق في الرياض وعنوان التسليم في جدة وبيانات الشخص المسؤول عن تسليم السيارة واستلامها. يتم الاتفاق على المواقع قبل تأكيد الحجز.",
+      "en": "Share the exact pickup address in Riyadh, the destination address in Jeddah, and contact details for the person handing over and receiving the vehicle. Collection and delivery locations are agreed before booking.",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:22": {
+      "ar": "المعلومات المطلوبة لعرض السعر",
+      "en": "What to send for your quote",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:23": {
+      "ar": "ماركة السيارة وموديلها وسنة الصنع",
+      "en": "Vehicle make, model and year",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:24": {
+      "ar": "هل تعمل السيارة ويمكن تحريكها وتوجيهها؟",
+      "en": "Whether the car starts, rolls and steers",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:25": {
+      "ar": "موعد الاستلام المطلوب والمواقع الدقيقة",
+      "en": "Preferred pickup date and exact locations",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:26": {
+      "ar": "أي انخفاض في ارتفاع السيارة أو متطلبات تحميل خاصة",
+      "en": "Any low clearance or special loading requirements",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:27": {
+      "ar": "السعر والموعد",
+      "en": "Price and timing",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:28": {
+      "ar": "يعتمد السعر على مواقع الاستلام والتسليم وحجم السيارة وحالتها ومتطلبات التحميل وتوفر النقل. يتم الاتفاق مباشرة على السعر وموعد الاستلام وموعد التسليم المتوقع قبل التأكيد.",
+      "en": "The quote depends on the pickup and delivery locations, vehicle size and condition, loading needs and transport availability. Price, collection time and estimated delivery are agreed directly before confirmation.",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:29": {
+      "ar": "استفسر عن هذا المسار عبر واتساب",
+      "en": "Ask about this route on WhatsApp",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:30": {
+      "ar": "أدخل تفاصيل السيارة",
+      "en": "Fill in vehicle details",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:31": {
+      "ar": "قبل الاستلام",
+      "en": "Before collection",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:32": {
+      "ar": "أزل المتعلقات الشخصية والتقط صوراً واضحة للسيارة واتفق على الوثائق والمفاتيح المطلوبة للتسليم. أخبرنا مسبقاً بأي أضرار موجودة أو قيود على التحميل.",
+      "en": "Remove personal belongings, take clear photos of the vehicle, and agree on any documents and keys needed for handover. Tell us about any existing damage or loading restrictions in advance.",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:33": {
+      "ar": "مستعد لنقل سيارتك؟",
+      "en": "Ready for your next move?",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:34": {
+      "ar": "ابدأ بمسارك، ودعنا نناقش التفاصيل.",
+      "en": "Start with your route. We’ll discuss the details.",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:35": {
+      "ar": "اطلب عرض سعر",
+      "en": "Get a transport quote",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:36": {
+      "ar": "سطحة هيدروليك مغلقة لنقل السيارات",
+      "en": "Enclosed hydraulic vehicle transport",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:37": {
+      "ar": "روابط سريعة",
+      "en": "Quick links",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:38": {
+      "ar": "الرئيسية",
+      "en": "Home",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:39": {
+      "ar": "الخدمات",
+      "en": "Services",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:40": {
+      "ar": "المسارات",
+      "en": "Routes",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:41": {
+      "ar": "معرض الصور",
+      "en": "Gallery",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:42": {
+      "ar": "تواصل معنا",
+      "en": "Contact us",
+      "page": "riyadh-to-jeddah"
+    },
+    "riyadh-to-jeddah:text:43": {
+      "ar": "واتساب",
+      "en": "WhatsApp",
+      "page": "riyadh-to-jeddah"
+    },
+    "dammam-to-riyadh:text:0": {
+      "ar": "خدمة نقل السيارات المغلقة",
+      "en": "Enclosed car transport",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:1": {
+      "ar": "جدة • الرياض • الدمام",
+      "en": "Jeddah • Riyadh • Dammam",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:2": {
+      "ar": "القائمة",
+      "en": "Menu",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:3": {
+      "ar": "الرئيسية",
+      "en": "Home",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:4": {
+      "ar": "خدماتنا",
+      "en": "Services",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:5": {
+      "ar": "المسارات",
+      "en": "Routes",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:6": {
+      "ar": "من نحن",
+      "en": "About",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:7": {
+      "ar": "تواصل معنا",
+      "en": "Contact",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:8": {
+      "ar": "المعرض",
+      "en": "Gallery",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:9": {
+      "ar": "جميع المسارات ←",
+      "en": "← All routes",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:10": {
+      "ar": "نقل السيارات من الدمام إلى الرياض",
+      "en": "Car transport from Dammam to Riyadh",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:11": {
+      "ar": "رتب استلام سيارتك في الدمام وتسليمها في الرياض. أرسل تفاصيل المركبة للاستفسار عن التوفر والحصول على عرض سعر.",
+      "en": "Plan pickup in Dammam and delivery in Riyadh. Send your vehicle details to check availability and receive a quote.",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:12": {
+      "ar": "صورة من معرض أعمال نقل السيارات.",
+      "en": "A photo from our vehicle transport gallery.",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:13": {
+      "ar": "تفاصيل مسارك",
+      "en": "Your route at a glance",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:14": {
+      "ar": "مدينة الاستلام",
+      "en": "Pickup city",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:15": {
+      "ar": "الدمام",
+      "en": "Dammam",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:16": {
+      "ar": "مدينة التسليم",
+      "en": "Delivery city",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:17": {
+      "ar": "الرياض",
+      "en": "Riyadh",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:18": {
+      "ar": "ترتيبات النقل",
+      "en": "Transport arrangement",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:19": {
+      "ar": "تحدد حسب نوع سيارتك وحالتها",
+      "en": "Confirmed for your vehicle",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:20": {
+      "ar": "الاستلام والتسليم",
+      "en": "Pickup and delivery",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:21": {
+      "ar": "شارك عنوان الاستلام الدقيق في الدمام وعنوان التسليم في الرياض وبيانات الشخص المسؤول عن تسليم السيارة واستلامها. يتم الاتفاق على المواقع قبل تأكيد الحجز.",
+      "en": "Share the exact pickup address in Dammam, the destination address in Riyadh, and contact details for the person handing over and receiving the vehicle. Collection and delivery locations are agreed before booking.",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:22": {
+      "ar": "المعلومات المطلوبة لعرض السعر",
+      "en": "What to send for your quote",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:23": {
+      "ar": "ماركة السيارة وموديلها وسنة الصنع",
+      "en": "Vehicle make, model and year",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:24": {
+      "ar": "هل تعمل السيارة ويمكن تحريكها وتوجيهها؟",
+      "en": "Whether the car starts, rolls and steers",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:25": {
+      "ar": "موعد الاستلام المطلوب والمواقع الدقيقة",
+      "en": "Preferred pickup date and exact locations",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:26": {
+      "ar": "أي انخفاض في ارتفاع السيارة أو متطلبات تحميل خاصة",
+      "en": "Any low clearance or special loading requirements",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:27": {
+      "ar": "السعر والموعد",
+      "en": "Price and timing",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:28": {
+      "ar": "يعتمد السعر على مواقع الاستلام والتسليم وحجم السيارة وحالتها ومتطلبات التحميل وتوفر النقل. يتم الاتفاق مباشرة على السعر وموعد الاستلام وموعد التسليم المتوقع قبل التأكيد.",
+      "en": "The quote depends on the pickup and delivery locations, vehicle size and condition, loading needs and transport availability. Price, collection time and estimated delivery are agreed directly before confirmation.",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:29": {
+      "ar": "استفسر عن هذا المسار عبر واتساب",
+      "en": "Ask about this route on WhatsApp",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:30": {
+      "ar": "أدخل تفاصيل السيارة",
+      "en": "Fill in vehicle details",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:31": {
+      "ar": "قبل الاستلام",
+      "en": "Before collection",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:32": {
+      "ar": "أزل المتعلقات الشخصية والتقط صوراً واضحة للسيارة واتفق على الوثائق والمفاتيح المطلوبة للتسليم. أخبرنا مسبقاً بأي أضرار موجودة أو قيود على التحميل.",
+      "en": "Remove personal belongings, take clear photos of the vehicle, and agree on any documents and keys needed for handover. Tell us about any existing damage or loading restrictions in advance.",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:33": {
+      "ar": "مستعد لنقل سيارتك؟",
+      "en": "Ready for your next move?",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:34": {
+      "ar": "ابدأ بمسارك، ودعنا نناقش التفاصيل.",
+      "en": "Start with your route. We’ll discuss the details.",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:35": {
+      "ar": "اطلب عرض سعر",
+      "en": "Get a transport quote",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:36": {
+      "ar": "سطحة هيدروليك مغلقة لنقل السيارات",
+      "en": "Enclosed hydraulic vehicle transport",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:37": {
+      "ar": "روابط سريعة",
+      "en": "Quick links",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:38": {
+      "ar": "الرئيسية",
+      "en": "Home",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:39": {
+      "ar": "الخدمات",
+      "en": "Services",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:40": {
+      "ar": "المسارات",
+      "en": "Routes",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:41": {
+      "ar": "معرض الصور",
+      "en": "Gallery",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:42": {
+      "ar": "تواصل معنا",
+      "en": "Contact us",
+      "page": "dammam-to-riyadh"
+    },
+    "dammam-to-riyadh:text:43": {
+      "ar": "واتساب",
+      "en": "WhatsApp",
+      "page": "dammam-to-riyadh"
+    }
+  },
+  "images": {
+    "riyadh-to-makkah:image:0": {
+      "src": "assets/10.jpg",
+      "alt": "ناقلة مغلقة لنقل السيارات",
+      "page": "riyadh-to-makkah"
+    },
+    "gallery:image:0": {
+      "src": "assets/1.jpg",
+      "alt": "نقل السيارات — 1",
+      "page": "gallery"
+    },
+    "gallery:image:1": {
+      "src": "assets/2.jpg",
+      "alt": "نقل السيارات — 2",
+      "page": "gallery"
+    },
+    "gallery:image:2": {
+      "src": "assets/3.jpg",
+      "alt": "نقل السيارات — 3",
+      "page": "gallery"
+    },
+    "gallery:image:3": {
+      "src": "assets/4.jpg",
+      "alt": "نقل السيارات — 4",
+      "page": "gallery"
+    },
+    "gallery:image:4": {
+      "src": "assets/5.jpg",
+      "alt": "نقل السيارات — 5",
+      "page": "gallery"
+    },
+    "gallery:image:5": {
+      "src": "assets/6.jpg",
+      "alt": "نقل السيارات — 6",
+      "page": "gallery"
+    },
+    "gallery:image:6": {
+      "src": "assets/7.jpg",
+      "alt": "نقل السيارات — 7",
+      "page": "gallery"
+    },
+    "gallery:image:7": {
+      "src": "assets/8.jpg",
+      "alt": "نقل السيارات — 8",
+      "page": "gallery"
+    },
+    "gallery:image:8": {
+      "src": "assets/9.jpg",
+      "alt": "نقل السيارات — 9",
+      "page": "gallery"
+    },
+    "gallery:image:9": {
+      "src": "assets/10.jpg",
+      "alt": "نقل السيارات — 10",
+      "page": "gallery"
+    },
+    "gallery:image:10": {
+      "src": "assets/11.jpg",
+      "alt": "نقل السيارات — 11",
+      "page": "gallery"
+    },
+    "gallery:image:11": {
+      "src": "assets/12.jpg",
+      "alt": "نقل السيارات — 12",
+      "page": "gallery"
+    },
+    "gallery:image:12": {
+      "src": "assets/13.jpg",
+      "alt": "نقل السيارات — 13",
+      "page": "gallery"
+    },
+    "gallery:image:13": {
+      "src": "assets/14.jpg",
+      "alt": "نقل السيارات — 14",
+      "page": "gallery"
+    },
+    "gallery:image:14": {
+      "src": "assets/15.jpg",
+      "alt": "نقل السيارات — 15",
+      "page": "gallery"
+    },
+    "gallery:image:15": {
+      "src": "assets/16.jpg",
+      "alt": "نقل السيارات — 16",
+      "page": "gallery"
+    },
+    "gallery:image:16": {
+      "src": "assets/17.jpg",
+      "alt": "نقل السيارات — 17",
+      "page": "gallery"
+    },
+    "gallery:image:17": {
+      "src": "assets/18.jpg",
+      "alt": "نقل السيارات — 18",
+      "page": "gallery"
+    },
+    "index:image:0": {
+      "src": "assets/10.jpg",
+      "alt": "ناقلة مغلقة لنقل السيارات",
+      "page": "index"
+    },
+    "index:image:1": {
+      "src": "assets/3.jpg",
+      "alt": "ناقلة مغلقة لنقل السيارات",
+      "page": "index"
+    },
+    "index:image:2": {
+      "src": "assets/8.jpg",
+      "alt": "ناقلة مغلقة لنقل السيارات",
+      "page": "index"
+    },
+    "index:image:3": {
+      "src": "assets/1.jpg",
+      "alt": "نقل السيارات بناقلة مغلقة",
+      "page": "index"
+    },
+    "index:image:4": {
+      "src": "assets/13.jpg",
+      "alt": "نقل السيارات بناقلة مغلقة",
+      "page": "index"
+    },
+    "index:image:5": {
+      "src": "assets/8.jpg",
+      "alt": "نقل السيارات بناقلة مغلقة",
+      "page": "index"
+    },
+    "index:image:6": {
+      "src": "assets/10.jpg",
+      "alt": "جدة إلى الرياض",
+      "page": "index"
+    },
+    "index:image:7": {
+      "src": "assets/3.jpg",
+      "alt": "جدة إلى الدمام",
+      "page": "index"
+    },
+    "jeddah-to-riyadh:image:0": {
+      "src": "assets/10.jpg",
+      "alt": "ناقلة مغلقة لنقل السيارات",
+      "page": "jeddah-to-riyadh"
+    },
+    "services:image:0": {
+      "src": "assets/10.jpg",
+      "alt": "ناقلة مغلقة لنقل السيارات",
+      "page": "services"
+    },
+    "services:image:1": {
+      "src": "assets/3.jpg",
+      "alt": "ناقلة مغلقة لنقل السيارات",
+      "page": "services"
+    },
+    "services:image:2": {
+      "src": "assets/8.jpg",
+      "alt": "ناقلة مغلقة لنقل السيارات",
+      "page": "services"
+    },
+    "jeddah-to-madinah:image:0": {
+      "src": "assets/10.jpg",
+      "alt": "ناقلة مغلقة لنقل السيارات",
+      "page": "jeddah-to-madinah"
+    },
+    "jeddah-to-dammam:image:0": {
+      "src": "assets/10.jpg",
+      "alt": "ناقلة مغلقة لنقل السيارات",
+      "page": "jeddah-to-dammam"
+    },
+    "riyadh-to-jeddah:image:0": {
+      "src": "assets/10.jpg",
+      "alt": "ناقلة مغلقة لنقل السيارات",
+      "page": "riyadh-to-jeddah"
+    },
+    "dammam-to-riyadh:image:0": {
+      "src": "assets/10.jpg",
+      "alt": "ناقلة مغلقة لنقل السيارات",
+      "page": "dammam-to-riyadh"
+    }
+  },
+  "gallery": [
+    {
+      "id": "1",
+      "src": "assets/1.jpg",
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport"
+    },
+    {
+      "id": "2",
+      "src": "assets/2.jpg",
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport"
+    },
+    {
+      "id": "3",
+      "src": "assets/3.jpg",
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport"
+    },
+    {
+      "id": "4",
+      "src": "assets/4.jpg",
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport"
+    },
+    {
+      "id": "5",
+      "src": "assets/5.jpg",
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport"
+    },
+    {
+      "id": "6",
+      "src": "assets/6.jpg",
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport"
+    },
+    {
+      "id": "7",
+      "src": "assets/7.jpg",
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport"
+    },
+    {
+      "id": "8",
+      "src": "assets/8.jpg",
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport"
+    },
+    {
+      "id": "9",
+      "src": "assets/9.jpg",
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport"
+    },
+    {
+      "id": "10",
+      "src": "assets/10.jpg",
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport"
+    },
+    {
+      "id": "11",
+      "src": "assets/11.jpg",
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport"
+    },
+    {
+      "id": "12",
+      "src": "assets/12.jpg",
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport"
+    },
+    {
+      "id": "13",
+      "src": "assets/13.jpg",
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport"
+    },
+    {
+      "id": "14",
+      "src": "assets/14.jpg",
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport"
+    },
+    {
+      "id": "15",
+      "src": "assets/15.jpg",
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport"
+    },
+    {
+      "id": "16",
+      "src": "assets/16.jpg",
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport"
+    },
+    {
+      "id": "17",
+      "src": "assets/17.jpg",
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport"
+    },
+    {
+      "id": "18",
+      "src": "assets/18.jpg",
+      "ar": "نقل السيارات بناقلة مغلقة",
+      "en": "Enclosed car transport"
+    }
+  ]
+}

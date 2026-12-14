@@ -1,0 +1,11 @@
+node_modules/
+.env
+uploads/
+*.log
+
+.wrangler/
+.dev.vars
+*.sql
+*.pem
+*.key
+secrets/
